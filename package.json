@@ -1,0 +1,28 @@
+{
+  "name": "pve-coin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@pump-fun/pump-sdk": "4.3.2",
+    "@pump-fun/pump-swap-sdk": "2.2.0",
+    "@solana/spl-token": "0.4.15",
+    "@solana/web3.js": "1.99.0",
+    "bn.js": "^5.2.2"
+  },
+  "scripts": {
+    "wallets": "node bot/wallets.js",
+    "launch": "node bot/launch.js",
+    "bot": "node bot/run.js",
+    "bot:once": "node bot/run.js --once",
+    "status": "node bot/status.js",
+    "test": "node --test test/flywheel.test.js"
+  },
+  "devDependencies": {
+    "@solana/kit": "^8.6.0",
+    "litesvm": "1.6.5"
+  }
+}

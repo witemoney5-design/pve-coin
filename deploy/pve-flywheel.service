@@ -1,0 +1,23 @@
+[Unit]
+Description=PVE Coin flywheel bot
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+User=pve
+WorkingDirectory=/opt/pve-coin
+ExecStart=/opt/node22/bin/node bot/run.js
+Restart=always
+RestartSec=30
+# Lets a buyback that is in flight finish
+TimeoutStopSec=180
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ReadWritePaths=/opt/pve-coin/burns.jsonl
+
+[Install]
+WantedBy=multi-user.target
