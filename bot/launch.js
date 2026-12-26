@@ -47,5 +47,5 @@ if (!live) {
   const env = fs.existsSync(envFile) ? fs.readFileSync(envFile, "utf8") : "";
   const line = `MINT=${mint.publicKey.toBase58()}`;
   fs.writeFileSync(envFile, /^MINT=.*$/m.test(env) ? env.replace(/^MINT=.*$/m, line) : `${env}\n${line}\n`);
-  console.log("Saved as MINT in .env. Put it in site/config.js too, then start the bot.");
+  console.log("Saved as MINT in .env. Put it in docs/config.js too, then start the bot.");
 }

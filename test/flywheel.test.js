@@ -64,7 +64,7 @@ test("a launch with a team buy also works and fits in one transaction", async ()
   chain.fresh(other.publicKey, bondingCurvePda(other.publicKey));
   const { instructions, amount } = await createInstructions(chain, {
     mint: other.publicKey, launcher: launcher.publicKey, creator: flywheel.publicKey,
-    name: "PVE Coin", symbol: "PVE", uri: `https://example.com/${"x".repeat(60)}.json`, devBuy: toLamports(0.5),
+    name: "PVE Coin", symbol: "PVE", uri: "https://raw.githubusercontent.com/witemoney5-design/pve-coin/v1/docs/metadata.json", devBuy: toLamports(0.5),
   });
   await send(chain, [launcher, other], instructions, fast);
   const account = getAssociatedTokenAddressSync(other.publicKey, launcher.publicKey, true, TOKEN_2022_PROGRAM_ID);

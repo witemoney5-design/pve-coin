@@ -20,6 +20,7 @@ export async function send(connection, signers, instructions, { priority = 0, dr
       }).compileToV0Message(),
     );
     tx.sign(signers);
+    if (tx.serialize().length > 1232) throw new Error("This is too big for one Solana transaction. Use a shorter METADATA_URI or name.");
     return tx;
   };
 
