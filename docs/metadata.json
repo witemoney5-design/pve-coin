@@ -2,6 +2,6 @@
   "name": "PVE Coin",
   "symbol": "PVE",
   "description": "Players versus The Dump. Creator fees buy the coin back and burn it.",
-  "image": "https://REPLACE-WITH-YOUR-LINK/coin.png",
-  "website": "https://REPLACE-WITH-YOUR-SITE"
+  "image": "https://raw.githubusercontent.com/witemoney5-design/pve-coin/ddcdc2e8f471fe70eee6c07348ebff979d04327b/docs/coin.png",
+  "website": "https://witemoney5-design.github.io/pve-coin/"
 }
